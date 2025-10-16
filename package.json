@@ -1,0 +1,25 @@
+{
+  "name": "online-bookstore-tests",
+  "version": "1.0.0",
+  "description": "Comprehensive test suite for Online Bookstore registration system",
+  "scripts": {
+    "test": "node run-tests.js",
+    "test:server": "cd server && npm test",
+    "test:client": "cd client && npm test",
+    "test:coverage": "node run-tests.js",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "testing",
+    "jest",
+    "white-box-testing",
+    "functional-testing",
+    "validation-testing",
+    "registration-system"
+  ],
+  "author": "Test Suite Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
